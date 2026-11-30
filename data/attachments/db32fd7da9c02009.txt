@@ -1,0 +1,8 @@
+[2m2026-11-30T12:59:04.652042Z[0m [[32m[1minfo     [0m] [1mPOST http://localhost:8081/web/index.php/api/v2/pim/employees[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-11-30T12:59:04.743487Z[0m [[32m[1minfo     [0m] [1m-> 200 http://localhost:8081/web/index.php/api/v2/pim/employees[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-11-30T12:59:04.745850Z[0m [[32m[1minfo     [0m] [1mGET http://localhost:8081/web/index.php/api/v2/pim/employees/295[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-11-30T12:59:04.861255Z[0m [[32m[1minfo     [0m] [1m-> 200 http://localhost:8081/web/index.php/api/v2/pim/employees/295[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-11-30T12:59:04.865142Z[0m [[32m[1minfo     [0m] [1mPUT http://localhost:8081/web/index.php/api/v2/pim/employees/295/personal-details[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-11-30T12:59:04.974514Z[0m [[32m[1minfo     [0m] [1m-> 200 http://localhost:8081/web/index.php/api/v2/pim/employees/295/personal-details[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-11-30T12:59:04.982375Z[0m [[32m[1minfo     [0m] [1mDELETE http://localhost:8081/web/index.php/api/v2/pim/employees[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-11-30T12:59:05.075801Z[0m [[32m[1minfo     [0m] [1m-> 200 http://localhost:8081/web/index.php/api/v2/pim/employees[0m [[0m[1m[34mframework.api.base_client[0m][0m
