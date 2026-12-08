@@ -1,0 +1,8 @@
+[2m2026-12-08T13:58:27.627139Z[0m [[32m[1minfo     [0m] [1mPOST https://restful-booker.herokuapp.com/auth[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-12-08T13:58:27.804790Z[0m [[32m[1minfo     [0m] [1m-> 200 https://restful-booker.herokuapp.com/auth[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-12-08T13:58:27.809196Z[0m [[32m[1minfo     [0m] [1mPOST https://restful-booker.herokuapp.com/booking[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-12-08T13:58:27.870339Z[0m [[32m[1minfo     [0m] [1m-> 200 https://restful-booker.herokuapp.com/booking[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-12-08T13:58:27.875999Z[0m [[32m[1minfo     [0m] [1mDELETE https://restful-booker.herokuapp.com/booking/11072[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-12-08T13:58:27.922068Z[0m [[32m[1minfo     [0m] [1m-> 403 https://restful-booker.herokuapp.com/booking/11072[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-12-08T13:58:27.923266Z[0m [[32m[1minfo     [0m] [1mDELETE https://restful-booker.herokuapp.com/booking/11072[0m [[0m[1m[34mframework.api.base_client[0m][0m
+[2m2026-12-08T13:58:27.973398Z[0m [[32m[1minfo     [0m] [1m-> 201 https://restful-booker.herokuapp.com/booking/11072[0m [[0m[1m[34mframework.api.base_client[0m][0m
